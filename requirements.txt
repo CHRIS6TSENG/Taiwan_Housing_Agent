@@ -1,0 +1,55 @@
+# === Agent Framework core (WorkflowBuilder, handoff, multi-agent, Message, etc.) ===
+agent-framework-core==1.18.0
+
+# === Anthropic connector (replaces agent-framework-foundry / FoundryChatClient) ===
+agent-framework-anthropic==1.0.0b260910
+anthropic==0.116.0
+
+# === A2A protocol (Agent-to-Agent) -- keep since you're using it ===
+a2a-sdk==1.1.2
+agent-framework-a2a==1.0.0b260910
+
+# === MCP (Model Context Protocol) ===
+agent-framework-tools==1.0.0b260730
+mcp==1.30.0
+mcp-types==2.2.0
+fastmcp            # weather / 591 / housing 三個 MCP server 都用它（若與上面 mcp 版本衝突見說明）
+
+# === Database: PostgreSQL + vector search (for your RAG) ===
+SQLAlchemy==2.0.54
+psycopg2-binary
+pgvector
+
+# === Web framework (to expose your agent as an API) ===
+fastapi==0.141.1
+uvicorn==0.53.0
+python-multipart==0.0.32
+sse-starlette==3.4.11
+
+# === HTTP client (for calling weather API, 591, etc.) ===
+httpx==0.28.1
+requests==2.34.2
+aiohttp==3.14.3
+
+# === weather MCP 需要 ===
+openmeteo-requests
+requests-cache
+retry-requests
+geopy
+
+# === Data processing ===
+pandas==3.0.5
+numpy==2.5.3
+
+# === Config / validation ===
+python-dotenv==1.2.3
+pydantic==2.13.5
+pydantic-settings==2.15.0
+
+# === Redis (optional, caching/session) ===
+redis==7.1.1
+
+# === Utilities ===
+tenacity==9.1.4
+rich==15.0.0
+PyYAML==6.0.3

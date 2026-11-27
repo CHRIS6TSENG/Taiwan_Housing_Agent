@@ -1,0 +1,41 @@
+# === 環境與機密資訊,絕對不能上傳 ===
+.env
+.env.*
+!.env.example
+
+# === Python 虛擬環境 ===
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# === Python 打包/快取相關 ===
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# === IDE / 編輯器設定檔 ===
+.vscode/
+.idea/
+*.swp
+
+# === 作業系統自動產生的檔案 ===
+.DS_Store
+Thumbs.db
+
+# === Docker 相關(本機 volume 資料,不該進版本控制) ===
+pgdata/
+
+# === 日誌檔案 ===
+*.log
+logs/
+
+# === 資料與紀錄（很大，或可由腳本重建）===
+data/
+law/
+*.sqlite
+*.jsonl.bak
+

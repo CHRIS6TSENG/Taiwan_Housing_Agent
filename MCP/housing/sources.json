@@ -1,0 +1,1488 @@
+[
+ {
+  "id": "S01",
+  "title": "建築法",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 6
+ },
+ {
+  "id": "S02",
+  "title": "違章建築處理辦法",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070124"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 5
+ },
+ {
+  "id": "S03",
+  "title": "公寓大廈管理條例",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 9
+ },
+ {
+  "id": "S04",
+  "title": "租賃住宅市場發展及管理條例",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060125"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S05",
+  "title": "土地法（第97、99、100條）",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060001"
+  ],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 0
+ },
+ {
+  "id": "S06",
+  "title": "民法（買賣、租賃、侵權）",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 6
+ },
+ {
+  "id": "S07",
+  "title": "不動產經紀業管理條例",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060066"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S08",
+  "title": "消費者保護法",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001"
+  ],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 0
+ },
+ {
+  "id": "S09",
+  "title": "都市危險及老舊建築物加速重建條例",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S10",
+  "title": "建築物結構安全性能評估辦法",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070259"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S11",
+  "title": "都市更新建築容積獎勵辦法／耐震不足認定相關辦法",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070298"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S12",
+  "title": "建築物耐震設計規範及解說（111年版）",
+  "publisher": "內政部／國家地震工程研究中心",
+  "type": "regulation",
+  "urls": [
+   "https://seaport.ncree.org/static/pdf/sederes/20220614_111%E5%B9%B4%E7%89%88%E5%BB%BA%E7%AF%89%E7%89%A9%E8%80%90%E9%9C%87%E8%A8%AD%E8%A8%88%E8%A6%8F%E7%AF%84%E5%8F%8A%E8%A7%A3%E8%AA%AA.pdf"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S13",
+  "title": "防震宣導：耐震設計規範沿革",
+  "publisher": "國家地震工程研究中心",
+  "type": "official_doc",
+  "urls": [
+   "https://www.ncree.org/safehome/ncr05/pc5_3.htm"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 6
+ },
+ {
+  "id": "S14",
+  "title": "內政部公告附件（耐震設計規範沿革／相關規定）",
+  "publisher": "內政部（轉載於 rootlaw）",
+  "type": "official_doc",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 4
+ },
+ {
+  "id": "S15",
+  "title": "成屋買賣定型化契約應記載及不得記載事項",
+  "publisher": "內政部／行政院",
+  "type": "contract_template",
+  "urls": [
+   "https://www.ey.gov.tw/File/399F33D0683F2239?A=C"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 16
+ },
+ {
+  "id": "S16",
+  "title": "預售屋買賣定型化契約應記載及不得記載事項",
+  "publisher": "內政部／行政院消保處",
+  "type": "contract_template",
+  "urls": [
+   "https://cpc.ey.gov.tw/File/3B7B11340EF26C6E?A=C"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 11
+ },
+ {
+  "id": "S17",
+  "title": "內政部111年5月18日函釋（預售屋相關）",
+  "publisher": "行政院",
+  "type": "official_letter",
+  "urls": [
+   "https://www.ey.gov.tw/Page/8F51FEE53AB45EA9/ced20110-1c22-4073-aaaf-9e9ffd0984c6"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S18",
+  "title": "內政部98年5月21日內授中辦地字第0980045022號書函（預售屋保固）",
+  "publisher": "行政院",
+  "type": "official_letter",
+  "urls": [
+   "https://www.ey.gov.tw/Page/8F51FEE53AB45EA9/e9b06fef-4cc2-4823-8c50-f3bdac047cdd"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S19",
+  "title": "住宅租賃契約書範本（113年7月8日版）",
+  "publisher": "內政部（彰化縣地政局轉載）",
+  "type": "contract_template",
+  "urls": [
+   "https://landoffice.chcg.gov.tw/files/住宅租賃契約書範本"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 20
+ },
+ {
+  "id": "S20",
+  "title": "內政部114年4月18日住宅租賃定型化契約修正公告",
+  "publisher": "內政部（政大地政學系轉載）",
+  "type": "announcement",
+  "urls": [
+   "https://www.ahs.nccu.edu.tw/resource/openfid.php?id=10534"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 4
+ },
+ {
+  "id": "S21",
+  "title": "租屋電費新制說明",
+  "publisher": "內政部",
+  "type": "press_release",
+  "urls": [
+   "https://www.moi.gov.tw/News_Content.aspx?n=4&s=317872"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S22",
+  "title": "113年7月8日住宅租賃定型化契約修正說明",
+  "publisher": "內政部",
+  "type": "press_release",
+  "urls": [
+   "https://www.moi.gov.tw/News_Content.aspx?n=145&s=317657"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S23",
+  "title": "109年8月14日租賃定型化契約修正說明",
+  "publisher": "內政部",
+  "type": "press_release",
+  "urls": [
+   "https://www.moi.gov.tw/News_Content.aspx?n=145&s=197534"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S24",
+  "title": "租賃專法懶人包",
+  "publisher": "內政部",
+  "type": "official_doc",
+  "urls": [
+   "https://ws.moi.gov.tw/001/Upload/OldFile/news_file/%E7%A7%9F%E8%B3%83%E5%B0%88%E6%B3%95%E6%87%B6%E4%BA%BA%E5%8C%85_1.pdf"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 5
+ },
+ {
+  "id": "S25",
+  "title": "租屋法律訴訟扶助新聞稿（114年）",
+  "publisher": "內政部",
+  "type": "press_release",
+  "urls": [
+   "https://www.moi.gov.tw/News_Content.aspx?n=4&s=331850"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S26",
+  "title": "住宅轉租定型化契約修正公告（113年11月21日）",
+  "publisher": "內政部（政大不動產研究中心轉載）",
+  "type": "announcement",
+  "urls": [
+   "https://rer.nccu.edu.tw/upload/article/829c1bd61f9d4da9abf28f76f4a7c558.pdf"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S27",
+  "title": "住宅租賃定型化契約應記載及不得記載事項（109年版文本）",
+  "publisher": "內政部（陽明交大轉載）",
+  "type": "contract_template",
+  "urls": [
+   "https://mt.nycu.edu.tw/menuDoc/4689"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 4
+ },
+ {
+  "id": "S28",
+  "title": "監察院調查報告（違建／建築管理）",
+  "publisher": "監察院",
+  "type": "audit_report",
+  "urls": [
+   "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/71107"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S29",
+  "title": "內政部營建署／消防相關公文（PDF）",
+  "publisher": "政府機關",
+  "type": "official_doc",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S30",
+  "title": "住宅用火災警報器設置辦法",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 4
+ },
+ {
+  "id": "S31",
+  "title": "住宅防火宣導",
+  "publisher": "內政部消防署",
+  "type": "official_doc",
+  "urls": [
+   "https://www.nfa.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=8245"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S32",
+  "title": "看屋檢查表（新北市政府轉載）",
+  "publisher": "新北市政府",
+  "type": "checklist",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S33",
+  "title": "內政部租賃住宅相關函釋與說明",
+  "publisher": "內政部",
+  "type": "official_letter",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S34",
+  "title": "監察院調查報告（建築物安全管理）",
+  "publisher": "監察院",
+  "type": "audit_report",
+  "urls": [
+   "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/52547"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S35",
+  "title": "高雄市違建處理計畫",
+  "publisher": "高雄市政府",
+  "type": "local_plan",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S36",
+  "title": "租屋糾紛調查新聞（109年住宅需求動向調查）",
+  "publisher": "新聞媒體",
+  "type": "news",
+  "urls": [
+   "https://www.nownews.com/"
+  ],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S37",
+  "title": "法律百科文章：違建與買賣",
+  "publisher": "法律百科",
+  "type": "commentary",
+  "urls": [
+   "https://www.legis-pedia.com/article/other/652"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S39",
+  "title": "地質敏感區／土壤液化／活動斷層查詢系統",
+  "publisher": "經濟部地質調查及礦業管理中心",
+  "type": "database",
+  "urls": [
+   "https://liquefaction.gsmma.gov.tw/gsmma/public/",
+   "https://fault.gsmma.gov.tw/",
+   "https://www.geologycloud.tw/"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S40",
+  "title": "淹水潛勢與災害圖資",
+  "publisher": "國家災害防救科技中心／水利署",
+  "type": "database",
+  "urls": [
+   "https://dmap.ncdr.nat.gov.tw/1109/disaster-topics/%E5%93%AA%E8%A3%A1%E5%AE%B9%E6%98%93%E6%B7%B9%E6%B0%B4-%E6%B7%B9%E6%B0%B4%E6%BD%9B%E5%8B%A2/"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S41",
+  "title": "建築研究所研究報告（建築物劣化／耐久）",
+  "publisher": "內政部建築研究所",
+  "type": "research",
+  "urls": [
+   "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39119"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S42",
+  "title": "驗屋專業與服務說明",
+  "publisher": "聯合新聞網",
+  "type": "news",
+  "urls": [
+   "https://money.udn.com/money/story/5621/9114625"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S43",
+  "title": "不動產糾紛調處比較資料（臺北市）",
+  "publisher": "臺北市政府",
+  "type": "official_doc",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S44",
+  "title": "購屋檢查與驗屋文章",
+  "publisher": "經濟日報／聯合新聞網",
+  "type": "news",
+  "urls": [
+   "https://money.udn.com/money/amp/story/5621/9653205"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 4
+ },
+ {
+  "id": "S45",
+  "title": "購屋檢查文章",
+  "publisher": "幸福空間 edh",
+  "type": "commentary",
+  "urls": [
+   "https://edh.tw/articles/ulcQTxU"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S46",
+  "title": "專家評論彙整（戴雲發／理財周刊／Yam）",
+  "publisher": "理財周刊等",
+  "type": "commentary",
+  "urls": [
+   "https://www.moneyweekly.com.tw/_Article?AID=87870",
+   "https://www.moneyweekly.com.tw/_Article?AID=131894",
+   "https://www.moneyweekly.com.tw/_Article?AID=128096",
+   "https://www.moneyweekly.com.tw/_Article?AID=108922",
+   "https://n.yam.com/Article/20170601727650"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 8
+ },
+ {
+  "id": "S47",
+  "title": "房地產消費糾紛統計報導（113年第4季）",
+  "publisher": "新聞媒體",
+  "type": "news",
+  "urls": [
+   "https://www.mirrormedia.mg/story/20250630cnt002"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S48",
+  "title": "新北市汐止地政事務所：不動產糾紛簡報",
+  "publisher": "新北市政府",
+  "type": "official_doc",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S49",
+  "title": "住宅租賃注意事項",
+  "publisher": "國立虎尾科技大學",
+  "type": "official_doc",
+  "urls": [
+   "https://eform.nfu.edu.tw/doc/pages_112/19-rent_notice.pdf"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 5
+ },
+ {
+  "id": "S50",
+  "title": "專業諮詢服務說明",
+  "publisher": "PRO360",
+  "type": "commentary",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S51",
+  "title": "租賃契約消費者說明",
+  "publisher": "行政院消費者保護處",
+  "type": "official_doc",
+  "urls": [
+   "https://cpc.ey.gov.tw/Page/53501D87F6A06C23/eb50775c-0236-43c4-8993-528b7a265780"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S52",
+  "title": "公共電視新聞：租屋／建築議題",
+  "publisher": "公共電視",
+  "type": "news",
+  "urls": [
+   "https://news.pts.org.tw/article/693302"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S53",
+  "title": "新北市建管查詢系統",
+  "publisher": "新北市政府",
+  "type": "database",
+  "urls": [
+   "https://building-management.publicwork.ntpc.gov.tw/bm_query.jsp"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S55",
+  "title": "報導者專題",
+  "publisher": "報導者",
+  "type": "news",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S56",
+  "title": "實價登錄查詢服務網",
+  "publisher": "內政部",
+  "type": "database",
+  "urls": [
+   "https://lvr.land.moi.gov.tw/jsp/index.jsp"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S57",
+  "title": "斡旋金與要約書說明",
+  "publisher": "行政院消費者保護處",
+  "type": "official_doc",
+  "urls": [
+   "https://cpc.ey.gov.tw/Page/53501D87F6A06C23/eb50775c-0236-43c4-8993-528b7a265780"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S58",
+  "title": "新聞：買到問題屋案例",
+  "publisher": "關鍵評論網",
+  "type": "news",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S59",
+  "title": "屋齡統計與老屋議題",
+  "publisher": "理財周刊",
+  "type": "commentary",
+  "urls": [
+   "https://www.moneyweekly.com.tw/_Article?AID=75031"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S60",
+  "title": "臺北市租賃糾紛案例",
+  "publisher": "臺北市政府",
+  "type": "official_doc",
+  "urls": [],
+  "fetch_status": "locator_only",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S61",
+  "title": "工商時報：房屋議題",
+  "publisher": "工商時報",
+  "type": "news",
+  "urls": [
+   "https://www.ctee.com.tw/news/20190809700158-430601"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S62",
+  "title": "房屋議題報導",
+  "publisher": "旺得富／中時",
+  "type": "news",
+  "urls": [
+   "https://wantrich.chinatimes.com/news/20211104900745-420501",
+   "https://wantrich.chinatimes.com/news/20250906900027-420101"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S63",
+  "title": "建物現況確認書說明",
+  "publisher": "理財周刊",
+  "type": "commentary",
+  "urls": [
+   "https://www.moneyweekly.com.tw/_Article?AID=61116"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S64",
+  "title": "地政局聯合稽查違規態樣",
+  "publisher": "理財周刊",
+  "type": "commentary",
+  "urls": [
+   "https://www.moneyweekly.com.tw/_Article?AID=98617"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S65",
+  "title": "新頭殼報導（2020）",
+  "publisher": "新頭殼",
+  "type": "news",
+  "urls": [
+   "https://newtalk.tw/news/view/2020-08-14/450964"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-10-28",
+  "used_by_chunks": 0
+ },
+ {
+  "id": "S66",
+  "title": "建築技術規則建築設計施工編（第1條、第4-1條、第4-2條、第31條；頁面顯示修正日期民國115年2月23日）",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070115"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 4
+ },
+ {
+  "id": "S67",
+  "title": "守護家人及自身安全 預防住宅火災 請記得3習慣4對策5不要",
+  "publisher": "內政部消防署",
+  "type": "official_doc",
+  "urls": [
+   "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/326/relfile/70446/213632/87961f15-a329-4f82-8e85-225c02930036.pdf"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S68",
+  "title": "公視新聞：新北板橋地下室違規隔成10間套房出租（2023/9/5）",
+  "publisher": "公視新聞網",
+  "type": "news",
+  "urls": [
+   "https://news.pts.org.tw/article/654940"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S69",
+  "title": "NOWnews：高雄社區凱米颱風架設防水閘門（2024/7/26）",
+  "publisher": "NOWnews",
+  "type": "news",
+  "urls": [
+   "https://www.nownews.com/news/6480086"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S70",
+  "title": "防水閘門、擋水板介紹（房感知識庫）",
+  "publisher": "房感 HouseFeel（民間）",
+  "type": "commentary",
+  "urls": [
+   "https://www.housefeel.com.tw/article/防水閘門-水閘門-颱風-淹水-擋水板/"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S71",
+  "title": "公寓大廈管理條例第10條說明（法律百科）",
+  "publisher": "法律百科 Legispedia（民間，已停止更新）",
+  "type": "commentary",
+  "urls": [
+   "https://www.legis-pedia.com/article/housing-land-neighbors/700"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S72",
+  "title": "Yahoo房地產：頂樓戶酷熱 合法棚架隔熱又防水（2021/7/28）（舊報導，數字已與2026年報導不同）",
+  "publisher": "Yahoo奇摩股市／房地產",
+  "type": "news",
+  "urls": [
+   "https://tw.stock.yahoo.com/news/%E3%80%90%E6%8A%97%E6%9A%91%E7%9C%81%E9%9B%BB%E3%80%91%E9%A0%82%E6%A8%93%E6%88%B6%E9%85%B7%E7%86%B1-%E5%90%88%E6%B3%95%E6%A3%9A%E6%9E%B6%E9%9A%94%E7%86%B1%E5%8F%88%E9%98%B2%E6%B0%B4-060613019.html"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S73",
+  "title": "NOWnews：頂樓隔熱方式（2025/7/16）",
+  "publisher": "NOWnews",
+  "type": "news",
+  "urls": [
+   "https://www.nownews.com/news/6707566"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S74",
+  "title": "Yahoo奇摩：頂樓漏水可以合法搭斜屋頂？各縣市規定差很大（2026/6/29）",
+  "publisher": "Yahoo奇摩股市／房地產",
+  "type": "news",
+  "urls": [
+   "https://tw.stock.yahoo.com/news/%E9%A0%82%E6%A8%93%E6%BC%8F%E6%B0%B4%E5%8F%AF%E4%BB%A5%E5%90%88%E6%B3%95%E6%90%AD%E6%96%9C%E5%B1%8B%E9%A0%82%EF%BC%9F%E9%98%BF%E6%98%8E%E6%8F%90%E9%86%92%EF%BC%9A%E5%85%A8%E5%8F%B0%E8%A6%8F%E5%AE%9A%E5%B7%AE%E5%BE%88%E5%A4%A7%EF%BC%8C%E5%85%8D%E5%BB%BA%E7%85%A7%E4%B8%8D%E7%AD%89%E6%96%BC%E5%85%8D%E7%94%B3%E8%AB%8B-225300775.html"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S75",
+  "title": "新北市頂樓遮雨棚申請懶人包：新舊法規（部落格，2024/10）",
+  "publisher": "喬王的投資理財筆記（民間）",
+  "type": "commentary",
+  "urls": [
+   "https://mrjoewang.com/rooftop-shelter-in-new-taipei-city/"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S76",
+  "title": "建築法（臺北市法規查詢系統轉載，最新修正日期民國111年5月11日）",
+  "publisher": "臺北市法規查詢系統（轉載中央法規）",
+  "type": "law",
+  "urls": [
+   "https://laws.gov.taipei/law/LawSearch/LawExport/FL003824?type=0"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 4
+ },
+ {
+  "id": "S77",
+  "title": "建築物使用類組及變更使用辦法（最新修正日期民國114年5月13日）",
+  "publisher": "臺北市法規查詢系統（轉載中央法規）",
+  "type": "law",
+  "urls": [
+   "https://laws.gov.taipei/law/LawSearch/LawPrint/FL032060?type=0"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S78",
+  "title": "建築物室內裝修管理辦法（轉載頁面顯示最近修正日期民國112年12月11日）",
+  "publisher": "6laws.net（民間轉載）",
+  "type": "law",
+  "urls": [
+   "https://6laws.net/6law/law3/%E5%BB%BA%E7%AF%89%E7%89%A9%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95.htm"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S79",
+  "title": "建築物公共安全檢查簽證及申報辦法摺頁（114年1月）",
+  "publisher": "新北市政府工務局",
+  "type": "official_doc",
+  "urls": [
+   "https://www.publicwork.ntpc.gov.tw/userfiles/1060700/files/%E6%91%BA%E9%A0%81-%E5%BB%BA%E7%AF%89%E7%89%A9%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E6%91%BA%E9%A0%81-%E6%9C%80%E7%B5%82%E7%89%881140214.pdf"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S80",
+  "title": "消防法（臺北市法規查詢系統轉載，最新修正民國113年11月29日，114年6月1日施行）",
+  "publisher": "臺北市法規查詢系統（轉載中央法規）",
+  "type": "law",
+  "urls": [
+   "https://laws.gov.taipei/law/LawSearch/LawPrint/FL005007?type=2"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S81",
+  "title": "各類場所消防安全設備設置標準（最新修正民國113年4月24日）",
+  "publisher": "全國法規資料庫（法務部）",
+  "type": "law",
+  "urls": [
+   "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120029"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S82",
+  "title": "公視新聞：2026年300億元中央擴大租金補貼專案（2025/11/17）",
+  "publisher": "公視新聞網",
+  "type": "news",
+  "urls": [
+   "https://news.pts.org.tw/article/781642"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S83",
+  "title": "工商時報：租金補貼115年新制（2025/11/25）",
+  "publisher": "工商時報",
+  "type": "news",
+  "urls": [
+   "https://www.ctee.com.tw/news/20251125701065-430104"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S84",
+  "title": "租補核定突破83萬戶（115年5月6日新聞稿）",
+  "publisher": "內政部國土管理署",
+  "type": "official_doc",
+  "urls": [
+   "https://www.moi.gov.tw/News_Content.aspx?n=8&s=338232"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S85",
+  "title": "旺得富：房屋租金支出特別扣除額（2026/4/20）",
+  "publisher": "中國時報旺得富理財網",
+  "type": "news",
+  "urls": [
+   "https://wantrich.chinatimes.com/news/20260420900107-420501"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S86",
+  "title": "聯合新聞網：租屋族報稅房屋租金支出特別扣除額（2026/4/29）",
+  "publisher": "聯合新聞網",
+  "type": "news",
+  "urls": [
+   "https://udn.com/news/story/7243/9471349"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S87",
+  "title": "契稅（電子申報繳稅服務網，頁面更新日期115-09-08）",
+  "publisher": "財政部電子申報繳稅服務網",
+  "type": "official_doc",
+  "urls": [
+   "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/local/deed-tax/YQZLEmg"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S88",
+  "title": "實價登錄2.0新制QA（未載明發布日期；110年7月1日施行）",
+  "publisher": "內政部地政司（彰化縣地政事務所轉載）",
+  "type": "official_doc",
+  "urls": [
+   "https://landoffice.chcg.gov.tw/files/QA_127_1110617.pdf"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-20",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S89",
+  "title": "113年房屋稅條例修正重點",
+  "publisher": "新北市政府稅捐稽徵處",
+  "type": "official_doc",
+  "urls": [
+   "https://www.tax.ntpc.gov.tw/dl-6472-4227020e23c94cd292f1937383c26c0c.html"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S90",
+  "title": "房屋稅課稅期間、繳納時間、稅率（天下雜誌，2024）",
+  "publisher": "天下雜誌",
+  "type": "commentary",
+  "urls": [
+   "https://www.cw.com.tw/article/5125613"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S91",
+  "title": "新北市房屋稅徵收率自治條例修正（住展雜誌轉載，2025/1/24）",
+  "publisher": "住展雜誌／科技新報",
+  "type": "news",
+  "urls": [
+   "https://finance.technews.tw/2025/01/24/new-taipei-city-property-tax-revision/"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S92",
+  "title": "房地合一稅2.0常見問答",
+  "publisher": "財政部",
+  "type": "official_doc",
+  "urls": [
+   "https://download.tax.nat.gov.tw/irn/IRN2_QA.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S93",
+  "title": "房地合一2.0三讀通過 7大修正重點（天下雜誌，2021）",
+  "publisher": "天下雜誌",
+  "type": "news",
+  "urls": [
+   "https://www.cw.com.tw/index.php/article/5114299"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S94",
+  "title": "土地增值稅稅率與優惠說明（含自用住宅用地稅率）",
+  "publisher": "財政部電子申報繳稅服務網",
+  "type": "official_doc",
+  "urls": [
+   "https://www.etax.nat.gov.tw/etwmain/attachments/p6mOlN1",
+   "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-knowledge/gj6vOzN"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S95",
+  "title": "買賣成屋之一般注意事項",
+  "publisher": "臺北市政府地政局",
+  "type": "official_doc",
+  "urls": [
+   "https://www-ws.gov.taipei/001/Upload/305/relfile/11455/125156/79ff71a4-f0a4-4364-bfca-3324b5cd67ce.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 3
+ },
+ {
+  "id": "S96",
+  "title": "預售屋、成屋的履約保證機制（智富，2025/7/30）",
+  "publisher": "商業周刊智富",
+  "type": "commentary",
+  "urls": [
+   "https://smart.businessweekly.com.tw/Reading/WebArticle.aspx?id=7012730"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S97",
+  "title": "成屋買賣完稅與過戶流程說明",
+  "publisher": "新北市政府地政局",
+  "type": "official_doc",
+  "urls": [
+   "https://www-ws.land.ntpc.gov.tw/001/Upload/405/relfile/9030/8000/3de40b90-69e3-4ba1-8a2c-529ff0cfee25.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S98",
+  "title": "住宅火災及地震基本保險宣導簡報（2026/3/27）",
+  "publisher": "財團法人住宅地震保險基金（臺中市政府轉載）",
+  "type": "official_doc",
+  "urls": [
+   "https://www.htanzi.taichung.gov.tw/media/1348386/住宅地震基本保險宣導.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S99",
+  "title": "住宅地震基本險保額與理賠說明（金管會與產險業者，NOWnews）",
+  "publisher": "NOWnews",
+  "type": "news",
+  "urls": [
+   "https://www.nownews.com/news/2698981"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S100",
+  "title": "地震險三大不保項目與房貸投保（工商時報）",
+  "publisher": "工商時報",
+  "type": "news",
+  "urls": [
+   "https://ctee.com.tw/news/insurance/720532.html"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S101",
+  "title": "臺北市訴願決定書（防空避難設備兼停車空間，引述內政部函釋）",
+  "publisher": "臺北市政府法規查詢系統",
+  "type": "official_letter",
+  "urls": [
+   "https://laws.gov.taipei/law/LawDecision/ContentExport?id=556-011"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S102",
+  "title": "臺北市防空避難設備兼作他種用途處理原則",
+  "publisher": "臺北市政府法規查詢系統",
+  "type": "local_plan",
+  "urls": [
+   "https://laws.gov.taipei/law/LawSearch/LawExport/FL004169?type=0"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S103",
+  "title": "臺北市政府法規委員會函（引述公寓大廈管理條例相關條文）",
+  "publisher": "臺北市政府法規查詢系統",
+  "type": "official_letter",
+  "urls": [
+   "https://laws.gov.taipei/law/Interpretation/RelatedLaw/FE015867"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S104",
+  "title": "監察院調查報告：地下室違規使用案",
+  "publisher": "監察院",
+  "type": "audit_report",
+  "urls": [
+   "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/62191"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S105",
+  "title": "近鄰噪音的處理（法律百科）",
+  "publisher": "法律百科 Legispedia（民間，已停止更新）",
+  "type": "commentary",
+  "urls": [
+   "https://www.legis-pedia.com/article/377/download"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S106",
+  "title": "鄰居噪音可主張的權利（天下雜誌／律師專欄）",
+  "publisher": "天下雜誌",
+  "type": "commentary",
+  "urls": [
+   "https://www.cw.com.tw/article/5124716"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S107",
+  "title": "生活噪音是否構成社維法妨害公眾安寧（聯合報）",
+  "publisher": "聯合新聞網",
+  "type": "news",
+  "urls": [
+   "https://udn.com/news/story/7321/9637823"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S108",
+  "title": "刑事局：租屋被要求先付訂金才能看房恐是詐騙（2024/6/29）",
+  "publisher": "中央社",
+  "type": "news",
+  "urls": [
+   "https://www.cna.com.tw/news/asoc/202406290176.aspx"
+  ],
+  "fetch_status": "fetched",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S109",
+  "title": "租屋詐騙三大手法與自保五步驟",
+  "publisher": "國立中興大學學務處（轉載警政資訊）",
+  "type": "news",
+  "urls": [
+   "https://osa.nchu.edu.tw/osa/arm/sys/modules/tadnews/pda.php?nsn=1397"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S110",
+  "title": "開學季租屋詐騙警報（假寄鑰匙、釣魚連結）",
+  "publisher": "三立新聞網",
+  "type": "news",
+  "urls": [
+   "https://www.setn.com/news/1904675"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S111",
+  "title": "都市計畫法第41條（臺北市法規查詢系統轉載）",
+  "publisher": "臺北市政府法規查詢系統（轉載中央法規）",
+  "type": "law",
+  "urls": [
+   "https://laws.gov.taipei/Law/LawSearch/LawChapterArticle/FL003591?chapterno=3"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S112",
+  "title": "全國土地使用分區資料查詢系統說明與使用分區風險（LINE TODAY）",
+  "publisher": "LINE TODAY",
+  "type": "news",
+  "urls": [
+   "https://today.line.me/tw/v3/article/Ya5jXpQ"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S113",
+  "title": "非典型住宅：事務所宅、工業宅與商業區（商周）",
+  "publisher": "商業周刊",
+  "type": "commentary",
+  "urls": [
+   "https://www.businessweekly.com.tw/business/blog/3008785"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S114",
+  "title": "認識山坡地（水土保持法與山坡地申請）",
+  "publisher": "臺北市政府大地工程處",
+  "type": "official_doc",
+  "urls": [
+   "https://www-ws.gov.taipei/001/Upload/public/Attachment/52616472128.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S115",
+  "title": "山坡地水土保持設施維護檢查常見問答",
+  "publisher": "臺北市政府大地工程處",
+  "type": "official_doc",
+  "urls": [
+   "https://www-ws.gov.taipei/001/Upload/public/Attachment/52616463972.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S116",
+  "title": "買山坡地房屋怎麼看風險（工商時報）",
+  "publisher": "工商時報",
+  "type": "news",
+  "urls": [
+   "https://www.ctee.com.tw/news/20241125700001-431001"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S117",
+  "title": "內政部：申請租金補貼不需房東同意，房東不得禁止",
+  "publisher": "內政部",
+  "type": "official_doc",
+  "urls": [
+   "https://www.moi.gov.tw/News_Content.aspx%3Fn%3D4%26s%3D263921"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S118",
+  "title": "租賃專法修法方向調整（聯合報，2026/7）",
+  "publisher": "聯合新聞網",
+  "type": "news",
+  "urls": [
+   "https://udn.com/news/story/7243/9640175"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S119",
+  "title": "內政部持續精進包租代管、租金補貼政策（115年5月4日新聞稿）",
+  "publisher": "內政部國土管理署",
+  "type": "official_doc",
+  "urls": [
+   "https://www.moi.gov.tw/News_Content.aspx?n=8&s=338192"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S120",
+  "title": "臺北市出租房屋租稅優惠一覽表",
+  "publisher": "臺北市政府",
+  "type": "official_doc",
+  "urls": [
+   "https://www-ws.gov.taipei/001/Upload/336/relfile/16016/4068/3ad22b1d-9504-4f75-ac4a-7acd1101d08c.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S121",
+  "title": "社會住宅包租代管第4期計畫宣傳摺頁（2023版）",
+  "publisher": "臺北市政府都市發展局",
+  "type": "official_doc",
+  "urls": [
+   "https://www.udd.gov.taipei/assets/fqG3ogqi6Q2PE8hF8Znn1i/attachs/社會住宅包租代管第4期計畫宣傳摺頁(2023版).pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S122",
+  "title": "住宅租賃法規與實務簡報（114.12.11）",
+  "publisher": "內政部地政司（臺北市地政局轉載）",
+  "type": "official_doc",
+  "urls": [
+   "https://www-ws.gov.taipei/001/Upload/305/relfile/11455/4360/9d3f4c90-c2ee-4d71-b71a-7f95b7052e69.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S123",
+  "title": "臺北市鼓勵設置防水閘門（板）115年度專案補助計畫",
+  "publisher": "臺北市政府",
+  "type": "official_doc",
+  "urls": [
+   "https://www-ws.gov.taipei/001/Upload/334/relfile/15936/132905/b9074691-4f52-4587-9542-57348f97e157.pdf"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 2
+ },
+ {
+  "id": "S124",
+  "title": "住宅地震基本保險調整說明（保額、保費、承保範圍，旺得富2022）",
+  "publisher": "中國時報旺得富理財網",
+  "type": "news",
+  "urls": [
+   "https://wantrich.chinatimes.com/news/20220727900292-420501"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S125",
+  "title": "中央銀行理監事聯席會議決議新聞稿（115.9.17，修正「中央銀行對金融機構辦理不動產抵押貸款業務規定」，附修正重點對照表，2026.9.18生效）",
+  "publisher": "中央銀行",
+  "type": "official",
+  "urls": [
+   "https://www.cbc.gov.tw/tw/cp-357-192864-4319f-1.html"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S126",
+  "title": "自然人第2戶購屋貸款最高可貸7成 18日起上路（中央社2026/9/17）",
+  "publisher": "中央社",
+  "type": "news",
+  "urls": [
+   "https://www.cna.com.tw/news/afe/202609170249.aspx"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ },
+ {
+  "id": "S127",
+  "title": "2026 第七波信用管制規定整理（寬限期、換屋18個月切結；該文成數為3月版本，已過時，僅引用換屋切結與寬限期說明）",
+  "publisher": "Money101",
+  "type": "web",
+  "urls": [
+   "https://www.money101.com.tw/blog/%E9%99%90%E8%B2%B8%E4%BB%A4%E8%A7%A3%E6%9E%90"
+  ],
+  "fetch_status": "partial",
+  "accessed": "2026-11-22",
+  "used_by_chunks": 1
+ }
+]

@@ -1,0 +1,28 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: yourpassword
+      POSTGRES_DB: agent_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  agent:
+    build: .
+    depends_on:
+      - postgres
+    environment:
+      DATABASE_URL: postgresql://postgres:yourpassword@postgres:5432/agent_db
+    env_file:
+      - .env
+    volumes:
+      - hfcache:/root/.cache/huggingface     # bge-m3 模型快取（約 2GB，只下載一次）
+      - ./data:/data                         # 實價登錄 CSV、屋齡資料庫、工具紀錄
+
+volumes:
+  pgdata:
+  hfcache:
+

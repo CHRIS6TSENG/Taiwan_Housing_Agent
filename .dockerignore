@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.git/
+.gitignore
+pgdata/
+.vscode/
+.DS_Store
+data/
+law/
+*.sqlite
