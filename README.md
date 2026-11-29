@@ -19,7 +19,7 @@ show_tool_log.py        查看工具呼叫紀錄
 MCP/
   item/                 屋齡推估（building_age.py：實價登錄匯入與查詢）
   weather/              座標與氣候
-  housing/              RAG 知識庫（語料、ingest、檢索、評估）
+  housing/              RAG 知識庫（語料、ingest、檢索、評估） 
 ```
 
 
