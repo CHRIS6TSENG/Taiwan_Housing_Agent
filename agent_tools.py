@@ -1,8 +1,8 @@
 """把 weather / 591 / housing 三個工具集合成 agent 能直接呼叫的函式工具（不走 MCP stdio）。
 
 放在專案根目錄（和 main.py 同層）。MCP/ 底下的資料夾名稱必須是：
-    MCP/weather   MCP/mcp_591   MCP/housing
-（591 的程式碼內部用 `from mcp_591.xxx import ...`，所以資料夾一定要叫 mcp_591，不能叫 591_agent。）
+    MCP/weather   MCP/item   MCP/housing
+（有搜尋模組時另放在 MCP 底下；沒有就自動進入受限模式。）
 
 每個工具都包了兩層保護：
   1. 單次對話回合的呼叫次數上限（環境變數 MAX_TOOL_CALLS_PER_TURN，預設 40），避免無限迴圈狂打 591。
@@ -23,7 +23,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Annotated
 
-# 讓 weather、mcp_591、housing 都能以頂層套件名稱 import（它們內部是這樣寫的）
+# 讓 MCP 底下的各套件都能以頂層套件名稱 import（它們內部是這樣寫的）
 sys.path.insert(0, str(Path(__file__).resolve().parent / "MCP"))
 
 from agent_framework import tool  # noqa: E402
@@ -397,7 +397,7 @@ if s591 is not None:
 
 else:
     # 受限模式：沒有 591 搜尋，使用者直接提供地址，只用實價登錄推估屋齡。
-    from mcp_591 import building_age as _ba  # noqa: E402
+    from item import building_age as _ba  # noqa: E402
 
     @tool(name="get_building_age", description=(
         "用實價登錄推估建物屋齡。需要使用者提供地址（含路名與門牌）；總樓層數可選，用來縮小同路段樣本。"
