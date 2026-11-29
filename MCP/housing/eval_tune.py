@@ -46,7 +46,7 @@ def to_arr(v):
 def scorers():
     d = {"只用內文 (w=0)": lambda b, q: b}
     for w in (1.0, 0.97, 0.95, 0.92, 0.90, 0.85):
-        d[f"max(內文, {w}×問法)  ← w={w}" + ("（原本 ）" if w == 1.0 else "")] = (
+        d[f"max(內文, {w}×問法)  ← w={w}" + ("（原本）" if w == 1.0 else "")] = (
             lambda b, q, w=w: np.maximum(b, w * q))
     for a in (0.9, 0.8, 0.7, 0.5):
         d[f"{a}×內文 + {1 - a:.1f}×問法"] = lambda b, q, a=a: a * b + (1 - a) * q
