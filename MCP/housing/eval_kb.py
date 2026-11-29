@@ -1,6 +1,6 @@
 """匯入後的檢查：確認知識庫真的有向量、而且查得到。
 
-    docker compose run --rm agent python -m housing.eval_kb
+    docker compose run --rm -e PYTHONPATH=/app/MCP agent python -m housing.eval_kb
 
 做兩件事：
 1. 數一下資料表筆數。
