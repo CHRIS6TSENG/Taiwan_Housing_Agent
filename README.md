@@ -104,9 +104,6 @@ server 用 stdio 啟動。環境變數要由 MCP 用戶端明確傳入，子行�
 | weather | `python -m weather.mcp_server` | get_coordinates、get_weather |
 | housing-kb | `python -m housing.mcp_server` | search_housing_kb |
 
-
-weather 與 housing-kb 使用相對匯入，必須用 `python -m` 啟動，不能直接指向檔案。
-
 ## 評估
 
 知識庫檢索用留一法評估（493 句口語問法）：第 1 名命中率 75%，前 5 名 95%。問法是作者自行撰寫，權重只在這組問句上調整，真實使用者的問句還需另外收集。
