@@ -44,9 +44,7 @@ Agent 直接呼叫 `agent_tools.py`，不經過 MCP。`MCP/` 下的 server 是�
 ```bash
 cp .env.example .env
 # 編輯 .env：編輯金鑰等參數
-```
 
-```bash
 # 建置映像（程式碼是 COPY 進映像，改程式後要重建）
 docker compose build agent
 
@@ -62,7 +60,7 @@ docker compose run --rm agent python main.py
 docker compose run --rm -e PYTHONPATH=/app/MCP agent python -m housing.ingest
 ```
 
-***`DATABASE_URL` 由 compose 提供。若更換嵌入模型，要同步修改 `schema.sql` 的 `vector(N)` 維度（bge-m3 為 1024）。
+若更換嵌入模型，要同步修改 `schema.sql` 的 `vector(N)` 維度（bge-m3 為 1024）。
 
 檢索工具 `search_housing_kb(query, topic, audience, k)` 的可用值：
 
