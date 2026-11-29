@@ -4,7 +4,7 @@
 
 設計原則：每一句法律或專業說法都必須來自工具回傳或知識庫；查不到就說「不確定」。
 
-> **關於 591 搜尋模組**：完整版含 591 租售物件搜尋，但 591 服務條款第三十條禁止未經授權的自動擷取，所以**公開版不含搜尋模組**，Agent 會自動進入「受限模式」：由使用者直接提供地址（與總樓層），其餘分析流程相同。見下方「受限模式」。
+> **關於房屋搜尋模組**：因服務條款第三十條禁止未經授權的自動擷取，所以**公開版不含搜尋模組**，Agent 會自動進入「受限模式」：由使用者直接提供地址（與總樓層），其餘分析流程相同。見下方「受限模式」。
 
 ## 技術
 
@@ -17,20 +17,17 @@ main.py                 Agent 進入點與系統指示
 agent_tools.py          Agent 直接呼叫的工具（屋齡、氣候、知識庫）
 show_tool_log.py        查看工具呼叫紀錄
 MCP/
-  mcp_591/              屋齡推估（building_age.py：實價登錄匯入與查詢）
   weather/              座標與氣候
   housing/              RAG 知識庫（語料、ingest、檢索、評估）
 ```
-
-`mcp_591/` 這個資料夾名稱是沿用完整版的套件名稱，公開版裡只剩屋齡推估。
 
 Agent 直接呼叫 `agent_tools.py`，不經過 MCP。`MCP/` 下的 server 是同一套核心的對外介面，供其他 MCP 用戶端使用。
 
 ## 受限模式
 
-`agent_tools.py` 啟動時嘗試載入 591 搜尋模組；找不到就進入受限模式：
+`agent_tools.py` 啟動時嘗試載入房屋搜尋模組；找不到就進入受限模式：
 
-- 沒有 `search_sale`、`search_rent` 等 591 工具，Agent 不會搜尋、也不會編造物件清單。
+- 沒有 `search_sale`、`search_rent` 等房屋搜尋工具，Agent 不會搜尋、也不會編造物件清單。
 - `get_building_age` 改為直接用實價登錄推估：使用者提供地址（含路名與門牌），可附總樓層。
 - 屋齡之後的流程不變：依年代查耐震規範、屋齡劣化與氣候、違建、自我檢查、契約與糾紛。
 
@@ -85,14 +82,14 @@ docker compose run --rm -e PYTHONPATH=/app/MCP agent python -m housing.ingest
 
 ```bash
 docker compose run --rm -e PYTHONPATH=/app/MCP agent \
-  python -m mcp_591.building_age build /data/lvr_csv
+  python -m item.building_age build /data/lvr_csv
 ```
 
 3. 單獨查詢屋齡推估（`--floors` 為總樓層，用來縮小同路段範圍）：
 
 ```bash
 docker compose run --rm -e PYTHONPATH=/app/MCP agent \
-  python -m mcp_591.building_age query --city 台北市 --district 信義區 --address 中坡南路 --floors 7
+  python -m item.building_age query --city 台北市 --district 信義區 --address 中坡南路 --floors 7
 ```
 
 屋齡查詢順序（公開版從實價登錄開始）：同門牌 → 區段門牌 → 座標半徑（需另匯入座標，目前未啟用）→ 同路段。同路段推估會依總樓層、再依建物型態縮小樣本，篩完不足 3 棟就不篩，並回報樣本組成；只有範圍時不給單一數字。
