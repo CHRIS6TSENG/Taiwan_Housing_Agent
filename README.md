@@ -17,9 +17,11 @@ main.py                 Agent 進入點與系統指示
 agent_tools.py          Agent 直接呼叫的工具（屋齡、氣候、知識庫）
 show_tool_log.py        查看工具呼叫紀錄
 MCP/
+  item/                 屋齡推估（building_age.py：實價登錄匯入與查詢）
   weather/              座標與氣候
   housing/              RAG 知識庫（語料、ingest、檢索、評估）
 ```
+
 
 Agent 直接呼叫 `agent_tools.py`，不經過 MCP。`MCP/` 下的 server 是同一套核心的對外介面，供其他 MCP 用戶端使用。
 
