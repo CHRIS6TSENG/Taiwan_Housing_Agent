@@ -2,7 +2,7 @@
 
 根據使用者提供地址與條件，系統用實價登錄推估屋齡，再依屋齡、樓層與氣候資料，從知識庫查出耐震、違建、看屋自我檢查與契約的相關規範與提醒。個人專案。
 
-設計原則：每一句法律或專業說法都必須來自工具回傳或知識庫；未查不到的物件則會回應「不確定」。
+設計原則：每一句法律或專業說法都必須來自工具回傳或知識庫；未查到的物件則會回應「不確定」。
 
 > **關於房屋搜尋模組**：此版本**不含搜尋模組**，Agent 會自動進入「受限模式」：由使用者直接提供地址（與總樓層），其餘分析流程相同。見下方「受限模式」。
 
@@ -70,7 +70,7 @@ docker compose run --rm -e PYTHONPATH=/app/MCP agent python -m housing.ingest
 
 ### 建立屋齡資料庫
 
-1. 建立 `data/lvr_csv/` 資料夾，到<a href = "https://plvr.land.moi.gov.tw/DownloadOpenData"></a>內政部不動產交易實價查詢服務網下載季度 CSV，解壓縮放進去。
+1. 建立 `data/lvr_csv/` 資料夾，到 [內政部不動產交易實價查詢服務網](https://plvr.land.moi.gov.tw/DownloadOpenData) 下載季度 CSV，解壓縮放進去。
 2. 匯入 PostgreSQL（`lvr` 表，可重複執行）：
 
 ```bash
