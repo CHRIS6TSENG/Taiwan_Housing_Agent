@@ -70,7 +70,7 @@ docker compose run --rm -e PYTHONPATH=/app/MCP agent python -m housing.ingest
 
 ### 建立屋齡資料庫
 
-1. 建立 `data/lvr_csv/` 資料夾，到內政部不動產交易實價查詢服務網下載季度 CSV，解壓縮放進去。
+1. 建立 `data/lvr_csv/` 資料夾，到<a href = "https://plvr.land.moi.gov.tw/DownloadOpenData"></a>內政部不動產交易實價查詢服務網下載季度 CSV，解壓縮放進去。
 2. 匯入 PostgreSQL（`lvr` 表，可重複執行）：
 
 ```bash
@@ -99,15 +99,11 @@ docker compose run --rm agent python show_tool_log.py age
 
 server 用 stdio 啟動。環境變數要由 MCP 用戶端明確傳入，子行程不會繼承 shell 的設定。
 
-| server | 啟動指令（工作目錄為專案根目錄） | 工具 |
+| server | 啟動指令 | 工具 |
 |---|---|---|
 | weather | `python -m weather.mcp_server` | get_coordinates、get_weather |
 | housing-kb | `python -m housing.mcp_server` | search_housing_kb |
 
-必要的環境變數：
-
-- `PYTHONPATH=<專案路徑>/MCP`
-- `DATABASE_URL=<Postgres 連線字串>`（知識庫需要）
 
 weather 與 housing-kb 使用相對匯入，必須用 `python -m` 啟動，不能直接指向檔案。
 
