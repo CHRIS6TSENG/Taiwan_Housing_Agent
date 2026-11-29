@@ -1,8 +1,8 @@
 # 台灣找房 AI 助理
 
-以 Claude 為核心的 Agent：使用者提供地址與條件，系統用實價登錄推估屋齡，再依屋齡、樓層與氣候資料，從知識庫查出耐震、違建、看屋自我檢查與契約的相關規範與提醒。個人專案。
+根據使用者提供地址與條件，系統用實價登錄推估屋齡，再依屋齡、樓層與氣候資料，從知識庫查出耐震、違建、看屋自我檢查與契約的相關規範與提醒。個人專案。
 
-設計原則：每一句法律或專業說法都必須來自工具回傳或知識庫；查不到就說「不確定」。
+設計原則：每一句法律或專業說法都必須來自工具回傳或知識庫；未查不到的物件則會回應「不確定」。
 
 > **關於房屋搜尋模組**：因服務條款第三十條禁止未經授權的自動擷取，所以**公開版不含搜尋模組**，Agent 會自動進入「受限模式」：由使用者直接提供地址（與總樓層），其餘分析流程相同。見下方「受限模式」。
 
@@ -37,17 +37,14 @@ Agent 直接呼叫 `agent_tools.py`，不經過 MCP。`MCP/` 下的 server 是�
 幫我查台北市信義區中坡南路 10 號，總樓層 7 層的屋齡
 ```
 
-## 環境需求
+## 使用
 
-- Docker 與 Docker Compose（建議 Docker 磁碟上限 48 GB：模型快取約 4.5 GB，實價登錄資料另計）
-- Anthropic API 金鑰：複製 `.env.example` 為 `.env` 並填入（`.env` 已在 `.gitignore`，不要 commit）：
+啟動前請先完成資料匯入：知識庫與屋齡資料庫。
 
 ```bash
 cp .env.example .env
-# 編輯 .env：ANTHROPIC_API_KEY=你的金鑰
+# 編輯 .env：編輯金鑰等參數
 ```
-
-## 使用
 
 ```bash
 # 建置映像（程式碼是 COPY 進映像，改程式後要重建）
@@ -57,9 +54,7 @@ docker compose build agent
 docker compose run --rm agent python main.py
 ```
 
-啟動前請先完成下面兩個資料匯入：知識庫與屋齡資料庫。
-
-### 匯入知識庫
+### 匯入法律相關知識庫
 
 知識庫語料在 `MCP/housing/corpus_slim.jsonl`，來源登記在 `MCP/housing/sources.json`。匯入會建立資料表（`schema.sql`）、用 bge-m3 算向量，條目與來源以 upsert 寫入，口語問法每次清空後重寫，可重複執行：
 
@@ -67,7 +62,7 @@ docker compose run --rm agent python main.py
 docker compose run --rm -e PYTHONPATH=/app/MCP agent python -m housing.ingest
 ```
 
-`DATABASE_URL` 由 compose 提供。若更換嵌入模型，要同步修改 `schema.sql` 的 `vector(N)` 維度（bge-m3 為 1024）。
+***`DATABASE_URL` 由 compose 提供。若更換嵌入模型，要同步修改 `schema.sql` 的 `vector(N)` 維度（bge-m3 為 1024）。
 
 檢索工具 `search_housing_kb(query, topic, audience, k)` 的可用值：
 
