@@ -1,6 +1,6 @@
 """比較不同的計分方式，看哪一種對「換一種說法問」最準（留一法）。
 
-    docker compose run --rm agent python -m MCP.housing.eval_tune
+        docker compose run --rm -e PYTHONPATH=/app/MCP agent python -m housing.eval_tune
 
 資料都從資料庫讀（內文向量、問法向量），不需要載入模型，幾秒就跑完。
 每句問法都排除「它自己」，再看正確那則排第幾。
