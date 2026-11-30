@@ -15,8 +15,8 @@
 實價登錄資料庫建立：
     1. 到 https://plvr.land.moi.gov.tw/DownloadOpenData 下載 CSV（可選多季）
        解壓縮後會有 a_lvr_land_a.csv、f_lvr_land_a.csv ... 等檔案
-    2. python -m mcp_591.building_age build <CSV 資料夾>
-    3. （可選）python -m mcp_591.building_age import-geo <address,lat,lng 的 CSV>
+    2. python -m item.building_age build <CSV 資料夾>
+    3. （可選）python -m item.building_age import-geo <address,lat,lng 的 CSV>
        用你自己的 geocoder 把門牌轉成座標後匯入，才能使用座標半徑查詢
 
 資料存在 Postgres（和知識庫同一個資料庫），連線字串取自環境變數 DATABASE_URL，
@@ -810,7 +810,7 @@ def _main(argv: list[str]) -> int:
     import argparse
     import json
 
-    p = argparse.ArgumentParser(prog="python -m mcp_591.building_age")
+    p = argparse.ArgumentParser(prog="python -m item.building_age")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     b = sub.add_parser("build", help="匯入實價登錄 CSV")
